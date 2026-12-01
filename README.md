@@ -109,7 +109,3 @@ Solar charging integration and complete system validation remain subject to furt
 
 
 
-## Project Preview
-![Solar Car Prototype](images/prototype_voiture_solaire.png)
-## Node-RED Dashboard (Simulation)
-![Dashboard](images/dashboard_node_red.png)
